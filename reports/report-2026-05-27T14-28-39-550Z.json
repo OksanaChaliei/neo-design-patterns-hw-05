@@ -1,0 +1,18 @@
+{
+  "files": 587,
+  "directories": 96,
+  "totalSize": 29035247,
+  "extensions": {
+    "no extension": 34,
+    ".sample": 14,
+    ".json": 48,
+    ".md": 31,
+    ".js": 95,
+    ".ts": 303,
+    ".mjs": 8,
+    ".map": 42,
+    ".cts": 4,
+    ".mts": 6,
+    ".txt": 2
+  }
+}
